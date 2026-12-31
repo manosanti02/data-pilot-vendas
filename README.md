@@ -21,3 +21,14 @@ A regra principal do projeto é simples: **o Python calcula os números, a IA ap
 1. Instale as dependências:
    ```bash
    pip install pandas plotly python-dotenv requests streamlit
+   ```
+2. Copie o arquivo `.env.example` para `.env` e adicione sua chave do OpenRouter:
+   ```env
+   OPENROUTER_API_KEY=sua_chave_aqui
+   OPENROUTER_MODEL=openrouter/free
+   ```
+3. Gere a base tratada e inicie o app:
+   ```bash
+   py preprocess.py
+   py -m streamlit run app.py
+   ```
