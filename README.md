@@ -11,10 +11,10 @@ A regra principal do projeto é simples: **o Python calcula os números, a IA ap
 ## 📸 Prints do Projeto
 
 ### Painel de Vendas
-![Painel de Vendas](image.png)
+![Painel de Vendas](image2.png)
 
 ### Converse com os dados
-![Converse com os dados](image2.png)
+![Converse com os dados](image.png)
 
 ## ⚙️ Como executar localmente
 
